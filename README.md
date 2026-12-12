@@ -10,3 +10,4 @@
   * **AULA 07:** https://oandrefonseca.github.io/data-science/aulas/07-inferencia-estatistica.html
   * **AULA 08:** https://oandrefonseca.github.io/data-science/aulas/08-testes-parametricos.html
   * **AULA 09:** https://oandrefonseca.github.io/data-science/aulas/09-testes-nao-parametricos.html
+  * **AULA 10:** https://oandrefonseca.github.io/data-science/aulas/10-regressao-linear.html
